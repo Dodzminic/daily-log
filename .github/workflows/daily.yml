@@ -2,9 +2,11 @@ name: daily-commit
 
 on:
   schedule:
-    - cron: '0 1 * * *'    # 09:00 PH time
-    - cron: '0 5 * * *'    # 13:00 PH time
-    - cron: '0 10 * * *'   # 18:00 PH time
+    - cron: '7 0 * * *'
+    - cron: '7 3 * * *'
+    - cron: '7 6 * * *'
+    - cron: '7 9 * * *'
+    - cron: '7 12 * * *'
   workflow_dispatch:        # lets you press "Run workflow" to test
 
 permissions:
